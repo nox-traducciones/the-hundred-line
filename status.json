@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-29",
  "status": "beta",
  "stage": "Prueba en el juego",
  "version": "0.9.0",
@@ -71,7 +71,7 @@
   {
    "n": 7,
    "name": "Prueba en el juego",
-   "state": "pending",
+   "state": "in_progress",
    "note": null
   },
   {

@@ -53,6 +53,7 @@ THL es anterior al kit: lo adoptó la skill `loc-adopt` (2026-11-23). Las fases 
 
 ### Fase 7. Prueba en el juego
 
+- [x] Prueba de la 0.9.0: [#86](https://github.com/nox-traducciones/the-hundred-line/issues/86).
 - [ ] Verificar que el juego arranca con el parche y que tildes, ñ y ¿¡ se ven bien.
 - [ ] Jugar y completar las pruebas de TESTS.md (local), incluidos los renglones más anchos que el inglés (avisos `ancho` de la interfaz).
 
