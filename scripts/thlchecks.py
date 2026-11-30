@@ -107,6 +107,21 @@ def box_lines(es, width=None):
     return n
 
 
+# Tartamudeo (STYLE E-55): la letra repetida es la inicial de la palabra en español que sigue, nunca la del
+# inglés (*¿L-Ganamos?*, *T-¿Qué?*). Solo una letra; no cuentan los deletreos (*A-M-O-R*) ni lo que va tras un apóstrofo.
+_LETTER = "A-Za-zÁÉÍÓÚÑáéíóúñ"
+STUTTER = re.compile(rf"(?<![\w'-])([{_LETTER}])-(?:\1-)*[¿¡\"*]*([{_LETTER}])(?=[{_LETTER}'])")
+
+
+def stutter(es):
+    """Los tartamudeos cuya letra no es la inicial de la palabra que sigue."""
+    import unicodedata
+    def fold(c):
+        return unicodedata.normalize("NFD", c.lower())[0]
+    text = visible(es).replace("\\n", "\n")
+    return [m.group(0) for m in STUTTER.finditer(text) if fold(m.group(1)) != fold(m.group(2))]
+
+
 def check_line(r):
     en, es = r["en"], r["es"]
     out = []
@@ -141,6 +156,8 @@ def check_line(r):
         ws = max(len(x) for x in visible(es).split("\n"))
         if ws > we * 1.1 + 2:
             out.append(("ancho", f"renglón más largo: ES {ws}, EN {we} caracteres"))
+    for s in stutter(es):
+        out.append(("tartamudeo", f"«{s}»: la letra repetida no es la inicial de la palabra (E-55)"))
     # una línea que empieza en minúscula continúa la frase anterior, que ya tiene el signo de apertura
     if not re.match(r"[\s.…—]*[a-záéíóúñ]", visible(es)):
         if es.count("?") > es.count("¿"):

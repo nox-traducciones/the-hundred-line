@@ -112,7 +112,7 @@ Aquí no se agrega ninguna regla sin fuente.
 - **E-52** Signos de apertura obligatorios: `¿` y `¡`. Si la línea continúa una frase de la anterior (empieza en minúscula), el signo de apertura va en la anterior. [THL]
 - **E-53** `?!` del inglés → `¡¿...?!`. Varios signos de cierre llevan la misma cantidad de apertura: `¡¡FUERA!!`. [THL]
 - **E-54** Puntos suspensivos: tres puntos `...` (como el original), sin espacio antes. Sin espacios dobles ni espacio antes de un signo. [THL]
-- **E-55** Tartamudeo: `P-Por favor`, con la mayúscula repetida si la palabra la lleva. [THL]
+- **E-55** Tartamudeo: `P-Por favor`, con la mayúscula repetida si la palabra la lleva. La letra que se repite es la inicial de la palabra en español que sigue, nunca la del inglés: *Y-You mean...?* → *¿Q-Quieres decir...?*, no *¿Y-Quieres...?*. [THL, #78; usuario 2026-11-30]
 - **E-56** Gritos en MAYÚSCULAS, como el inglés. [THL]
 - **E-57** Porcentajes: el número va pegado al signo, sin espacio (*50%*, no *50 %*). [THL]
 - **E-58** Comillas: siempre rectas `"..."` (no `«»` ni `“”`; TECH.md, T-5). Donde el inglés o el japonés (「」, 『』) las usan para una cita; las que agrega solo uno de los dos, solo si aclaran que alguien cita o dice algo. El punto final va **fuera** de las comillas (`"...lo que yo diga".`); `?`, `!` y `...` van dentro si son de lo citado. [THL]

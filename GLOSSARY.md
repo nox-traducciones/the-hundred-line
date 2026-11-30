@@ -252,6 +252,7 @@ G-26.
 | Move Down | Movimiento - | Decidido (G-2) | JP 移動力ダウン. |
 | Attack Up | Ataque + | Decidido (G-2) | JP 攻撃力アップ. |
 | Attack Down | Ataque - | Decidido (G-2) | JP 攻撃力ダウン. |
+| Armor Piercing | Perforación de armadura | Decidido (G-2) | JP アーマー貫通. Decisión del usuario (2026-11-30), como ya lo usa el juego. |
 | Nice! Kills | Nice DEATH | Decidido (G-2, G-14) | JP ナイスDEATH. |
 | Act | Actuar | Decidido (G-2) | JP 行動 (comando de combate; el inglés a veces dice *Movement*, por error). |
 | Check Movement | Confirmar acción | Decidido (G-2) | JP 行動確認. |

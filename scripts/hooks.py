@@ -42,9 +42,10 @@ def write_translation(changes):
 
 
 def check(key, item, es):
-    """Espacio en pantalla (T-3), con la misma medida que `thl.py check` (scripts/thlchecks.py)."""
+    """Espacio en pantalla (T-3), con la misma medida que `thl.py check` (scripts/thlchecks.py), y el
+    tartamudeo con la letra de la palabra (E-55)."""
     import thlchecks as tc
-    out = []
+    out = [("tartamudeo", "E-55", f"«{s}»: la letra repetida no es la inicial de la palabra") for s in tc.stutter(es)]
     if key.startswith("message/"):
         n = tc.box_lines(es)
         if n > tc.BOX_LINES:
