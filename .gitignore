@@ -15,5 +15,4 @@ table/
 .claude/*
 !.claude/settings.json
 TESTS.md
-PENDING-REVIEW.md
 table/

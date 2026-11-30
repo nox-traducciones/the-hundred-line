@@ -1,7 +1,7 @@
 {
  "updated": "2026-11-30",
  "status": "beta",
- "stage": "Prueba en el juego",
+ "stage": "Glosario y fichas",
  "version": "0.9.0",
  "lines": 140590,
  "done": 140590,
@@ -47,14 +47,14 @@
   {
    "n": 3,
    "name": "Glosario y fichas",
-   "state": "done",
+   "state": "in_progress",
    "note": null
   },
   {
    "n": 4,
    "name": "Set de oro",
-   "state": "pending",
-   "note": "Todavía no: hace falta solo para corregir con `loc-batch` (skill `loc-start`, punto 5)."
+   "state": "done",
+   "note": "22 de 22 (oro-003)"
   },
   {
    "n": 5,

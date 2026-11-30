@@ -34,11 +34,20 @@ THL es anterior al kit: lo adoptó la skill `loc-adopt` (2026-11-23). Las fases 
 
 ### Fase 3. Glosario y fichas
 
-- [x] Glosario y guía de estilo, con las formas de dirigirse.
+- [x] Glosario: en el formato del kit (un término por fila, reglas G-), con la lista de antes del kit. Los términos que el juego no cumple, en PENDING.md.
+- [ ] Fichas de personajes: la base, con lo ya decidido, está en `characters/`; falta el perfilador (`loc-profiler`), antes de corregir cada sección.
+- [x] DECISIONS.md y PENDING.md al día.
+- [x] STYLE.md y TECH.md con los números del kit (E-, T-).
 
 ### Fase 4. Set de oro
 
-> Todavía no: hace falta solo para corregir con `loc-batch` (skill `loc-start`, punto 5).
+> 22 de 22 (oro-003)
+
+Obligatorio: sin él, `loc.py prepare` no arma lotes.
+
+- [x] Elegir con el usuario los casos reales (al menos uno de cada tipo; mejor dos o tres).
+- [x] Aprobarlo (`loc.py golden approve`).
+- [x] Probar a los agentes (`loc.py golden prepare`, traductor, revisor y corrector, `loc.py golden score`) hasta que pase.
 
 ### Fase 5. Piloto
 
