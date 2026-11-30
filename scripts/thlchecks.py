@@ -22,7 +22,7 @@ TERMS = [
     (r"\bMistress\b", r"\b(?:Sra\.|[Ss]eñora|[Aa]ma|reina) (?=Hiruko|Tsubasa)|\b[Ll]a ama\b|\b[Ee]l ama\b", "Reina + nombre"),
     (r"\bBP\b", r"\bPP\b|\bPH\b", "BP"),
     (r"V'ehxness|Dahl'xia|Zen'ta", r"\b(?:Vehxness|Dahlxia|Zenta)\b", "con apóstrofo (V'ehxness, Dahl'xia, Zen'ta)"),
-    # Nombres que inventó o cambió el inglés (criterio 2 del glosario)
+    # Nombres que inventó o cambió el inglés (GLOSSARY.md, G-11)
     (r"Second-to-Last|Second Academy", r"Segunda Academia|Academia de (?:la )?Penúltima|Penúltima Academia de la Defensa",
      "Penúltima Academia de Defensa"),
     (r"Revive-O-Matic", r"[Mm]áquina de resurrección|[Rr]esucitador|[Rr]eanimador|\b(?:[Ll]a|[Uu]na)\s+Revive-O-Matic",

@@ -8,7 +8,7 @@ ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DEST="${1:-$(dirname "$ROOT")}"
 OUT="$DEST/thl-local-$(date +%F).tar.gz"
 FILES=()
-for f in .claude PLAN.md TESTS.md PENDING-REVIEW.md backup build/work; do
+for f in .claude PLAN.md TESTS.md backup build/work; do
   [[ -e "$ROOT/$f" ]] && FILES+=("$f")
 done
 tar -czf "$OUT" -C "$ROOT" "${FILES[@]}"
