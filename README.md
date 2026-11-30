@@ -50,7 +50,7 @@ Necesitas tu propia copia del juego en Steam. No hace falta instalar nada más n
 
 <!-- loc:docs -->
 Localización: [Glosario](GLOSSARY.md) · [Estilo](STYLE.md) · [Decisiones](DECISIONS.md)\
-Desarrollo: [Plan](PLAN.md)
+Desarrollo: [Plan](PLAN.md) · [Técnica](TECH.md)
 <!-- /loc:docs -->
 
 Para colaborar o instalar desde el código (WSL o Linux): [CONTRIBUTING.md](CONTRIBUTING.md), con la estructura del proyecto y los scripts.

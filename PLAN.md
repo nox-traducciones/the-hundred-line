@@ -26,7 +26,7 @@ THL es anterior al kit: lo adoptó la skill `loc-adopt` (2026-11-23). Las fases 
 - [x] Adaptador: `scripts/kit_adapter.py export` (formato común) y los hooks sobre los TSV de `translation/`.
 - [x] Ida y vuelta idéntica: `build.sh` y el instalador, sin diferencias; los hooks del kit leen y escriben sin cambios.
 - [x] Caracteres: tildes, ñ y ¿¡ en las fuentes del menú, con el mismo ancho (`scripts/thlfuente.py`).
-- [x] Límites: cajas de 4 renglones y ancho de renglón (`scripts/thlchecks.py`).
+- [x] Límites: cajas de 3 renglones de ~62 caracteres y ancho de renglón (TECH.md, T-3), con la misma medida en `thl.py check` y `loc.py check` (`scripts/thlchecks.py`, `check()` en `scripts/hooks.py`).
 
 ### Fase 2. Inventario y costo
 

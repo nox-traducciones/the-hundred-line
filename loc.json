@@ -11,7 +11,7 @@
     {"name": "Secundarias", "prefixes": ["message/"]}
   ],
   "excluded": [],
-  "codes": ["\\{[a-z]+\\d*(?:\\([^)]*\\))?", "\\}"],
+  "codes": ["\\{[a-z]+\\d*(?:\\([^)]*\\))?", "\\}", "%[sd]"],
   "fixed_break": null,
   "encoding": "utf-8",
   "spanish_checks": true,
