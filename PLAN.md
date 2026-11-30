@@ -41,11 +41,13 @@ THL es anterior al kit: lo adoptó la skill `loc-adopt` (2026-11-23). Las fases 
 
 ### Fase 4. Set de oro
 
+> 22 de 22 (oro-003)
+
 Obligatorio: sin él, `loc.py prepare` no arma lotes.
 
-- [ ] Elegir con el usuario los casos reales (al menos uno de cada tipo; mejor dos o tres).
-- [ ] Aprobarlo (`loc.py golden approve`).
-- [ ] Probar a los agentes (`loc.py golden prepare`, traductor, revisor y corrector, `loc.py golden score`) hasta que pase.
+- [x] Elegir con el usuario los casos reales (al menos uno de cada tipo; mejor dos o tres).
+- [x] Aprobarlo (`loc.py golden approve`).
+- [x] Probar a los agentes (`loc.py golden prepare`, traductor, revisor y corrector, `loc.py golden score`) hasta que pase.
 
 ### Fase 5. Piloto
 
