@@ -9,6 +9,7 @@ Formato: `- [ ] \`clave\` (rol, motivo): «fragmento» → «propuesta». Por qu
 Se deciden al ver la pantalla.
 
 - [ ] Apóstrofos de los nombres (*V'ehxness*, *Dahl'xia*, *G'ie*): confirmar que se ven bien (GLOSSARY G-19).
+- [ ] `message/s14_a_splatter_bb_d096_m010_010/000_Sheet1#370` (caja, T-3): Partidas posteriores, ruta s14, Día 96, el diálogo de Gaku que repite «Tsubasa». Antes ocupaba 4 renglones y se salía de la caja; ahora es igual al original y debe caber en 3.
 
 ## Glosario contra el juego
 
