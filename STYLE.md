@@ -80,7 +80,7 @@ Aquí no se agrega ninguna regla sin fuente.
   | chaval | chico |
   | judía (legumbre) | frijol |
   | megafonía | altavoz |
-- **E-13** Tampoco van regionalismos latinoamericanos marcados: *¿ya?* por «¿sí?», *fome*, *lata*, *plata*, *tomar desayuno*, *chido*, *bacán*, *boludo*, *wey*, *pana*, *harto*, *po*, *cachai*, *recién*, *qué onda*, *nomás*. [THL]
+- **E-13** Tampoco van regionalismos latinoamericanos marcados: *¿ya?* por «¿sí?», *fome*, *lata*, *plata* por «dinero», *tomar desayuno*, *chido*, *bacán*, *boludo*, *wey*, *pana*, *harto* por «mucho» o «muy», *po*, *cachai*, *recién*, *qué onda*, *nomás*. Con otro sentido son español general: *bandeja de plata* (el metal), *estar harto de* («cansado de»), *¿Ya?* por *Already?*. [THL; usuario 2026-11-30]
 
 ## Localización y voz
 

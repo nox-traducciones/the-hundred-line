@@ -11,6 +11,9 @@ Se deciden al ver la pantalla.
 - [ ] Apóstrofos de los nombres (*V'ehxness*, *Dahl'xia*, *G'ie*): confirmar que se ven bien (GLOSSARY G-19).
 - [ ] `message/s14_a_splatter_bb_d096_m010_010/000_Sheet1#370` (caja, T-3): Partidas posteriores, ruta s14, Día 96, el diálogo de Gaku que repite «Tsubasa». Antes ocupaba 4 renglones y se salía de la caja; ahora es igual al original y debe caber en 3.
 
+- [ ] `text/sugoroku_event_select_result_name` #80212, #1090131 y #1090132, y `text/system_message` #1080 (revision-001): tablero de exploración (el conjuro y la llamada al ovni) y el aviso de los datos de la demo al empezar. Los renglones cambiaron de largo: confirmar que caben.
+- [ ] `text/common_message` #2204 (revision-001): decía «Nice! Kills» en inglés; ahora «Nice DEATH». Confirmar dónde aparece y que se ve bien.
+
 ## Glosario contra el juego
 
 Términos del glosario (la lista de antes del kit) que el texto del juego cumple en menos del 80 % de las líneas. El glosario manda (STYLE E-61), pero ante una inconsistencia no se cambia nada por cuenta propia: se decide aquí. Los que se cumplen más del 80 % quedan como avisos `glosario` para un lote.
@@ -48,6 +51,8 @@ Términos del glosario (la lista de antes del kit) que el texto del juego cumple
 - [ ] Glosario (G-3): *Pukette* → *Vomitana*, pero el juego lo cumple en 0 de 4 líneas. Ejemplo: `message/r00_0_1sttruer_00_d012_m040_010/000_Sheet1#590`: «Era  Vomitina .». ¿Se corrige el juego o el glosario?
 
 ## De los lotes
+
+- [ ] Set de oro (oro-005), `message/npc_chr006tuba_14_01/000_Sheet1#10` (traductor, sin regla): «No me nace hacer nada» para *I can't bring myself to*. Puede sonar regional y no está en E-12 ni E-13: ¿va a la lista? (En el juego, la línea dice «No puedo hacer otra cosa que dormir».)
 
 ## Delicadas de antes del kit
 
