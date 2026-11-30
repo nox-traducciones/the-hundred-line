@@ -59,6 +59,17 @@ def check(key, item, es):
     return out
 
 
+def accepted():
+    """Los avisos ya revisados que no son errores (review/ignore.csv, los mismos que salta `thl.py check`)."""
+    import csv
+    names = {"peninsular": "regional"}  # el nombre de THL -> el del kit
+    path = td.ROOT / "review" / "ignore.csv"
+    if not path.exists():
+        return []
+    with open(path, newline="", encoding="utf-8") as f:
+        return [(names.get(r["check"], r["check"]), r["key"]) for r in csv.DictReader(f)]
+
+
 def excluded(key, item):
     """Como `thl.py progress`: solo cuentan las líneas con texto visible en el original."""
     return item is not None and not item.get("en", "").strip()
