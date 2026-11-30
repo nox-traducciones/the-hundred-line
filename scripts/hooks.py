@@ -41,6 +41,24 @@ def write_translation(changes):
         td.save_es(rel, ours)
 
 
+def check(key, item, es):
+    """Espacio en pantalla (T-3), con la misma medida que `thl.py check` (scripts/thlchecks.py)."""
+    import thlchecks as tc
+    out = []
+    if key.startswith("message/"):
+        n = tc.box_lines(es)
+        if n > tc.BOX_LINES:
+            out.append(("caja", "T-3", f"{n} renglones (máximo {tc.BOX_LINES}, {tc.BOX_WIDTH} caracteres por renglón)"))
+        return out
+    en = (item or {}).get("src") or (item or {}).get("en") or ""
+    if "\n" in en.strip():
+        we = max(len(x) for x in tc.visible(en).split("\n"))
+        ws = max(len(x) for x in tc.visible(es).split("\n"))
+        if ws > we * 1.1 + 2:
+            out.append(("ancho", "T-3", f"renglón más largo: {ws} caracteres; el original, {we}"))
+    return out
+
+
 def excluded(key, item):
     """Como `thl.py progress`: solo cuentan las líneas con texto visible en el original."""
     return item is not None and not item.get("en", "").strip()
