@@ -87,18 +87,23 @@ def original_broken(en):
 BOX_WIDTH, BOX_LINES = 62, 3
 
 
-def box_lines(es):
-    """Renglones que ocupa un mensaje en la caja, partiendo por palabras como el motor."""
+def box_lines(es, width=None):
+    """Renglones que ocupa un mensaje en la caja, partiendo como el motor: por palabras, y una palabra
+    que no cabe en un renglón entero empieza en uno nuevo y se corta cada `width` letras (captura del
+    2026-11-09: «TsubasaTsubasa...», 64 + 64 + 29 letras en tres renglones)."""
+    width = width or BOX_WIDTH
     n = 0
     for para in visible(es).replace("\\n", "\n").split("\n"):
         n, cur = n + 1, 0
         for w in para.split(" "):
-            if cur == 0:
-                cur = len(w)
-            elif cur + 1 + len(w) <= BOX_WIDTH:
+            if cur and cur + 1 + len(w) <= width:
                 cur += 1 + len(w)
-            else:
-                n, cur = n + 1, len(w)
+                continue
+            if cur:
+                n += 1
+            chunks = max(1, -(-len(w) // width))
+            n += chunks - 1
+            cur = len(w) - (chunks - 1) * width
     return n
 
 

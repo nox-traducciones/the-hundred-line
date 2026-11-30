@@ -14,7 +14,7 @@ Lo que el juego necesita para que el texto no se rompa. Cada regla tiene un núm
 ## Espacio
 
 - **T-3** La caja:
-  - **Mensajes** (`message/`): la caja de diálogo admite 3 renglones de ~62 caracteres (unos 175 visibles, sin contar códigos); el inglés más largo mide 178. Con 4 renglones, la última palabra queda fuera de la caja (medido con capturas, 2026-11-03). Si el español no cabe, se acorta conservando el sentido y la voz. (`caja`)
+  - **Mensajes** (`message/`): la caja de diálogo admite 3 renglones de ~62 caracteres (unos 175 visibles, sin contar códigos); el inglés más largo mide 178. Con 4 renglones, la última palabra queda fuera de la caja (medido con capturas, 2026-11-03). El motor parte por palabras; una palabra que no cabe en lo que queda del renglón empieza en uno nuevo, y si es más larga que un renglón entero se corta letra por letra, cada 64 letras (captura del 2026-11-09). Un espacio de más antes de una palabra larga puede sumar un renglón. Si el español no cabe, se acorta conservando el sentido y la voz. (`caja`)
   - **Interfaz** (`text/`, con saltos en el original): el renglón más largo no pasa del ancho del renglón más largo del inglés (con un 10 % de margen). Se revisa en el juego (fase 7). (`ancho`)
 
 ## Caracteres
