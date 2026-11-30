@@ -49,6 +49,8 @@ Términos del glosario (la lista de antes del kit) que el texto del juego cumple
 
 ## De los lotes
 
+- [ ] Set de oro (oro-005), `message/npc_chr006tuba_14_01/000_Sheet1#10` (traductor, sin regla): «No me nace hacer nada» para *I can't bring myself to*. Puede sonar regional y no está en E-12 ni E-13: ¿va a la lista? (En el juego, la línea dice «No puedo hacer otra cosa que dormir».)
+
 ## Delicadas de antes del kit
 
 Líneas de partidas posteriores (rutas `s01` en adelante) con un juego de palabras, una referencia o un tic que se resolvió de forma provisional, para la revisión final del usuario (STYLE E-23). Vienen de PENDING-REVIEW.md, con el formato de entonces: ubicación, inglés, solución provisional y por qué.
