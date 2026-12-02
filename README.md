@@ -7,30 +7,39 @@ Traducción fan al español neutro de *The Hundred Line -Last Defense Academy-*,
 ## Instalar
 
 <!-- loc:install -->
-Necesitas tu propia copia del juego en Steam. No hace falta instalar nada más ni clonar el repositorio.
+**Requisitos:**
+
+- Copia propia del juego en Steam.
+- No hace falta instalar nada adicional ni clonar el repositorio.
 
 **Windows:**
 
-1. Descarga **THL-ESP-…-windows.zip** de la [última versión](https://github.com/nox-traducciones/the-hundred-line/releases/latest).
-2. Descomprímelo dentro de la carpeta del juego, junto a la carpeta `gamedata`. Para abrirla: en Steam, clic derecho en el juego > **Administrar** > **Explorar archivos locales**.
-3. En la carpeta **THL-ESP**, haz doble clic en **install.bat**.
-4. Abre el juego, ve a **Opciones** y cambia el idioma a **English**: el texto aparece en español.
+1. Descarga `THL-ESP-…-windows.zip` de la [última versión](https://github.com/nox-traducciones/the-hundred-line/releases/latest).
+2. Descomprímelo dentro de la carpeta del juego, junto a `gamedata`.
+3. Entra en `THL-ESP` y haz doble clic en `install.bat`.
+4. Abre el juego, ve a **Opciones** y elige el idioma **English** para verlo en español.
+
+- Para abrir la carpeta del juego en Steam: clic derecho en el juego > **Administrar** > **Explorar archivos locales**.
 
 <details>
 <summary>Linux y Steam Deck</summary>
 
-1. Descarga **THL-ESP-…-linux.tar.gz** de la [última versión](https://github.com/nox-traducciones/the-hundred-line/releases/latest) y descomprímelo dentro de la carpeta del juego, junto a `gamedata`.
-2. En la carpeta **THL-ESP**, ejecuta **install.sh**. En Steam Deck, en modo escritorio: clic derecho en install.sh > **Ejecutar en terminal**.
-3. Abre el juego, ve a **Opciones** y cambia el idioma a **English**: el texto aparece en español.
+1. Descarga `THL-ESP-…-linux.tar.gz` de la [última versión](https://github.com/nox-traducciones/the-hundred-line/releases/latest).
+2. Descomprímelo dentro de la carpeta del juego, junto a `gamedata`.
+3. Entra en `THL-ESP` y ejecuta `install.sh`.
+4. Abre el juego, ve a **Opciones** y elige el idioma **English** para verlo en español.
+
+- En Steam Deck (modo escritorio): clic derecho en `install.sh` > **Ejecutar en terminal**.
 
 </details>
 
 <details>
-<summary>Desinstalar, o si el juego se actualiza</summary>
+<summary>Desinstalar y actualizaciones</summary>
 
-1. El instalador guarda los archivos originales en `THL-ESP/backup/`: no borres esa carpeta antes de desinstalar.
-2. Para desinstalar, ejecuta **uninstall.bat** (Windows) o **uninstall.sh** (Linux). Si algo quedó mal, en Steam: **Propiedades** > **Archivos instalados** > **Verificar integridad de los archivos del juego**.
-3. Si Steam actualiza el juego, la traducción se pierde: vuelve a ejecutar el instalador. Si el juego recibió una actualización nueva, el instalador te avisa; en ese caso conviene bajar la última versión.
+- No borres `THL-ESP/backup/`: ahí se guardan los archivos originales.
+- Para desinstalar, ejecuta `uninstall.bat` (Windows) o `uninstall.sh` (Linux).
+- Si algo quedó mal, en Steam ve a **Propiedades** > **Archivos instalados** > **Verificar integridad de los archivos del juego**.
+- Si Steam actualiza el juego, vuelve a ejecutar el instalador (si la actualización cambió archivos, te avisará para bajar la última versión).
 
 </details>
 <!-- /loc:install -->
